@@ -1,0 +1,10 @@
+{
+  "name": "NAMMA OORU NAMMA DELIVERY",
+  "description": "A premium hyperlocal delivery ecosystem specifically designed for local communities, featuring advanced customer, merchant, and admin portals.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": []
+}
